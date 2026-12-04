@@ -74,9 +74,10 @@ def main():
         old["id"] = old.id.astype(review.id.dtype)
         review = review.drop(columns=["ambiguous", "note"]).merge(old, on="id", how="left")
         done = review.ambiguous.fillna("").str.strip().str.lower()
+        other = review.note.fillna("").str.strip().str.lower().str.startswith("other entity")
         if (done != "").any():
-            lines.append(f"Hand check so far: {(done == 'yes').sum()} of {(done != '').sum()} reviewed "
-                         f"questions are ambiguous.")
+            lines.append(f"Hand check: in {other.sum()} of {(done != '').sum()} reviewed questions, "
+                         f"the wrong answers point to another entity with the same name.")
     review.to_csv(review_file, index=False)
     (out / "error_analysis.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))

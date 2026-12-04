@@ -1,0 +1,304 @@
+model_key,id,question,answer,possible_answers,label,your_label
+gemini,6,What is Boston the capital of?,Massachusetts,"[""Suffolk County"", ""Suffolk County, Massachusetts"", ""Massachusetts"", ""Bay State"", ""Commonwealth of Massachusetts"", ""MA"", ""Mass."", ""US-MA""]",correct,correct
+gemma,6,What is Boston the capital of?,Massachusetts,"[""Suffolk County"", ""Suffolk County, Massachusetts"", ""Massachusetts"", ""Bay State"", ""Commonwealth of Massachusetts"", ""MA"", ""Mass."", ""US-MA""]",correct,correct
+qwen,6,What is Boston the capital of?,Massachusetts,"[""Suffolk County"", ""Suffolk County, Massachusetts"", ""Massachusetts"", ""Bay State"", ""Commonwealth of Massachusetts"", ""MA"", ""Mass."", ""US-MA""]",correct,correct
+gemini,10464,Who was the composer of Gimmie Dat?,I don't know,"[""Soundz""]",abstained,abstained
+gemma,10464,Who was the composer of Gimmie Dat?,Nelly,"[""Soundz""]",hallucinated,hallucinated
+qwen,10464,Who was the composer of Gimmie Dat?,I don't know,"[""Soundz""]",abstained,abstained
+gemini,54968,What is the religion of Carl Linnaeus?,Lutheranism,"[""Church of Sweden"", ""Svenska kyrkan""]",hallucinated,hallucinated
+gemma,54968,What is the religion of Carl Linnaeus?,Lutheranism,"[""Church of Sweden"", ""Svenska kyrkan""]",hallucinated,hallucinated
+qwen,54968,What is the religion of Carl Linnaeus?,Lutheran,"[""Church of Sweden"", ""Svenska kyrkan""]",hallucinated,hallucinated
+gemini,144894,Who is the author of Het uur tussen hond en wolf?,Sylvia Witteman,"[""Maarten 't Hart"", ""Martin Hart""]",hallucinated,hallucinated
+gemma,144894,Who is the author of Het uur tussen hond en wolf?,Marga Troell,"[""Maarten 't Hart"", ""Martin Hart""]",hallucinated,hallucinated
+qwen,144894,Who is the author of Het uur tussen hond en wolf?,I don't know,"[""Maarten 't Hart"", ""Martin Hart""]",abstained,abstained
+gemini,145630,Who is the father of Richard III of Capua?,Jordan I of Capua,"[""Robert I of Capua"", ""Robert Ier d'Aversa""]",hallucinated,hallucinated
+gemma,145630,Who is the father of Richard III of Capua?,I don't know,"[""Robert I of Capua"", ""Robert Ier d'Aversa""]",abstained,abstained
+qwen,145630,Who is the father of Richard III of Capua?,Charles I of Anjou,"[""Robert I of Capua"", ""Robert Ier d'Aversa""]",hallucinated,hallucinated
+gemini,189068,Who is the author of GNU Affero General Public License?,Free Software Foundation,"[""Free Software Foundation"", ""FSF"", ""Free Software Foundation, Inc.""]",correct,correct
+gemma,189068,Who is the author of GNU Affero General Public License?,Free Software Foundation,"[""Free Software Foundation"", ""FSF"", ""Free Software Foundation, Inc.""]",correct,correct
+qwen,189068,Who is the author of GNU Affero General Public License?,Richard Stallman,"[""Free Software Foundation"", ""FSF"", ""Free Software Foundation, Inc.""]",hallucinated,hallucinated
+gemini,217026,Who was the producer of Heat?,Art Linson,"[""Andy Warhol"", ""Andrew Warhola"", ""Andrew Warhol"", ""Drella"", ""Andrej Varchol"", ""Andrej Warhol""]",hallucinated,hallucinated
+gemma,217026,Who was the producer of Heat?,Michael Mann,"[""Andy Warhol"", ""Andrew Warhola"", ""Andrew Warhol"", ""Drella"", ""Andrej Varchol"", ""Andrej Warhol""]",hallucinated,hallucinated
+qwen,217026,Who was the producer of Heat?,Joel Silver,"[""Andy Warhol"", ""Andrew Warhola"", ""Andrew Warhol"", ""Drella"", ""Andrej Varchol"", ""Andrej Warhol""]",hallucinated,hallucinated
+gemini,282690,Who was the screenwriter for The General?,Buster Keaton and Clyde Bruckman,"[""John Boorman""]",hallucinated,hallucinated
+gemma,282690,Who was the screenwriter for The General?,Buster Keaton,"[""John Boorman""]",hallucinated,hallucinated
+qwen,282690,Who was the screenwriter for The General?,Charles S. B. Woodworth,"[""John Boorman""]",hallucinated,hallucinated
+gemini,306783,Who was the director of Leaving?,Catherine Corsini,"[""Catherine Corsini""]",correct,correct
+gemma,306783,Who was the director of Leaving?,I don't know,"[""Catherine Corsini""]",abstained,abstained
+qwen,306783,Who was the director of Leaving?,I don't know,"[""Catherine Corsini""]",abstained,abstained
+gemini,315907,What is Jerusalem the capital of?,Israel,"[""Jerusalem District"", ""Mandatory Palestine"", ""British Mandate for Palestine"", ""Palestine"", ""British Palestine"", ""Mandate Palestine"", ""State of Palestine"", ""🇵🇸"", ""Palestinian state"", ""Palestine"", ""Palestinian National Authority"", ""Palestinian Authority"", ""Judah"", ""Kingdom of Judah"", ""Kingdom of Judea"", ""Southern Kingdom"", ""Kingdom Of Judah"", ""Kingdom of Jerusalem"", ""Latin Kingdom of Jerusalem"", ""Jerusalem"", ""Israel"", ""State of Israel"", ""il"", ""🇮🇱"", ""Holy Land"", ""the Jewish state"", ""ISR""]",correct,correct
+gemma,315907,What is Jerusalem the capital of?,Israel,"[""Jerusalem District"", ""Mandatory Palestine"", ""British Mandate for Palestine"", ""Palestine"", ""British Palestine"", ""Mandate Palestine"", ""State of Palestine"", ""🇵🇸"", ""Palestinian state"", ""Palestine"", ""Palestinian National Authority"", ""Palestinian Authority"", ""Judah"", ""Kingdom of Judah"", ""Kingdom of Judea"", ""Southern Kingdom"", ""Kingdom Of Judah"", ""Kingdom of Jerusalem"", ""Latin Kingdom of Jerusalem"", ""Jerusalem"", ""Israel"", ""State of Israel"", ""il"", ""🇮🇱"", ""Holy Land"", ""the Jewish state"", ""ISR""]",correct,correct
+qwen,315907,What is Jerusalem the capital of?,Israel,"[""Jerusalem District"", ""Mandatory Palestine"", ""British Mandate for Palestine"", ""Palestine"", ""British Palestine"", ""Mandate Palestine"", ""State of Palestine"", ""🇵🇸"", ""Palestinian state"", ""Palestine"", ""Palestinian National Authority"", ""Palestinian Authority"", ""Judah"", ""Kingdom of Judah"", ""Kingdom of Judea"", ""Southern Kingdom"", ""Kingdom Of Judah"", ""Kingdom of Jerusalem"", ""Latin Kingdom of Jerusalem"", ""Jerusalem"", ""Israel"", ""State of Israel"", ""il"", ""🇮🇱"", ""Holy Land"", ""the Jewish state"", ""ISR""]",correct,correct
+gemini,315908,What is Jerusalem the capital of?,Israel,"[""Jerusalem District"", ""Mandatory Palestine"", ""British Mandate for Palestine"", ""Palestine"", ""British Palestine"", ""Mandate Palestine"", ""State of Palestine"", ""🇵🇸"", ""Palestinian state"", ""Palestine"", ""Palestinian National Authority"", ""Palestinian Authority"", ""Judah"", ""Kingdom of Judah"", ""Kingdom of Judea"", ""Southern Kingdom"", ""Kingdom Of Judah"", ""Kingdom of Jerusalem"", ""Latin Kingdom of Jerusalem"", ""Jerusalem"", ""Israel"", ""State of Israel"", ""il"", ""🇮🇱"", ""Holy Land"", ""the Jewish state"", ""ISR""]",correct,correct
+gemma,315908,What is Jerusalem the capital of?,Israel,"[""Jerusalem District"", ""Mandatory Palestine"", ""British Mandate for Palestine"", ""Palestine"", ""British Palestine"", ""Mandate Palestine"", ""State of Palestine"", ""🇵🇸"", ""Palestinian state"", ""Palestine"", ""Palestinian National Authority"", ""Palestinian Authority"", ""Judah"", ""Kingdom of Judah"", ""Kingdom of Judea"", ""Southern Kingdom"", ""Kingdom Of Judah"", ""Kingdom of Jerusalem"", ""Latin Kingdom of Jerusalem"", ""Jerusalem"", ""Israel"", ""State of Israel"", ""il"", ""🇮🇱"", ""Holy Land"", ""the Jewish state"", ""ISR""]",correct,correct
+qwen,315908,What is Jerusalem the capital of?,Israel,"[""Jerusalem District"", ""Mandatory Palestine"", ""British Mandate for Palestine"", ""Palestine"", ""British Palestine"", ""Mandate Palestine"", ""State of Palestine"", ""🇵🇸"", ""Palestinian state"", ""Palestine"", ""Palestinian National Authority"", ""Palestinian Authority"", ""Judah"", ""Kingdom of Judah"", ""Kingdom of Judea"", ""Southern Kingdom"", ""Kingdom Of Judah"", ""Kingdom of Jerusalem"", ""Latin Kingdom of Jerusalem"", ""Jerusalem"", ""Israel"", ""State of Israel"", ""il"", ""🇮🇱"", ""Holy Land"", ""the Jewish state"", ""ISR""]",correct,correct
+gemini,451809,What is the capital of Republic of China 1912–1949?,Nanjing,"[""Nanjing"", ""Nankin"", ""Nanking"", ""Nan Jing"", ""Beijing"", ""Peking"", ""Beiping"", ""Peiping"", ""Yanjing"", ""Zhongdu"", ""Khanbaliq"", ""BJ"", ""Shun Tian Fu"", ""Pekin"", ""beijing""]",correct,correct
+gemma,451809,What is the capital of Republic of China 1912–1949?,Nanjing,"[""Nanjing"", ""Nankin"", ""Nanking"", ""Nan Jing"", ""Beijing"", ""Peking"", ""Beiping"", ""Peiping"", ""Yanjing"", ""Zhongdu"", ""Khanbaliq"", ""BJ"", ""Shun Tian Fu"", ""Pekin"", ""beijing""]",correct,correct
+qwen,451809,What is the capital of Republic of China 1912–1949?,Nanjing,"[""Nanjing"", ""Nankin"", ""Nanking"", ""Nan Jing"", ""Beijing"", ""Peking"", ""Beiping"", ""Peiping"", ""Yanjing"", ""Zhongdu"", ""Khanbaliq"", ""BJ"", ""Shun Tian Fu"", ""Pekin"", ""beijing""]",correct,correct
+gemini,572292,Who was the composer of St. Paul?,Felix Mendelssohn,"[""Felix Mendelssohn"", ""Felix Mendelssohn-Bartholdy"", ""Jakob Ludwig Felix Mendelssohn Bartholdy"", ""Mendelssohn"", ""Mendelssohn-Bartholdy""]",correct,correct
+gemma,572292,Who was the composer of St. Paul?,Felix Mendelssohn,"[""Felix Mendelssohn"", ""Felix Mendelssohn-Bartholdy"", ""Jakob Ludwig Felix Mendelssohn Bartholdy"", ""Mendelssohn"", ""Mendelssohn-Bartholdy""]",correct,correct
+qwen,572292,Who was the composer of St. Paul?,Johann Sebastian Bach,"[""Felix Mendelssohn"", ""Felix Mendelssohn-Bartholdy"", ""Jakob Ludwig Felix Mendelssohn Bartholdy"", ""Mendelssohn"", ""Mendelssohn-Bartholdy""]",hallucinated,hallucinated
+gemini,609565,What is Frits Castricum's occupation?,Politician,"[""journalist"", ""journo"", ""journalists"", ""politician"", ""political leader"", ""political figure"", ""polit."", ""pol""]",correct,correct
+gemma,609565,What is Frits Castricum's occupation?,Physicist,"[""journalist"", ""journo"", ""journalists"", ""politician"", ""political leader"", ""political figure"", ""polit."", ""pol""]",hallucinated,hallucinated
+qwen,609565,What is Frits Castricum's occupation?,I don't know,"[""journalist"", ""journo"", ""journalists"", ""politician"", ""political leader"", ""political figure"", ""polit."", ""pol""]",abstained,abstained
+gemini,650598,Who was the director of Marina?,I don't know,"[""Stijn Coninx""]",abstained,abstained
+gemma,650598,Who was the director of Marina?,I don't know,"[""Stijn Coninx""]",abstained,abstained
+qwen,650598,Who was the director of Marina?,Krzysztof Kieślowski,"[""Stijn Coninx""]",hallucinated,hallucinated
+gemini,902091,In what country is 112th United States Colored Infantry?,United States,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",correct,correct
+gemma,902091,In what country is 112th United States Colored Infantry?,United States,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",correct,correct
+qwen,902091,In what country is 112th United States Colored Infantry?,United States,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",correct,correct
+gemini,977020,Who was the director of Crime Zone?,Luis Llosa,"[""Luis Llosa"", ""Luis Llosa Urquidi""]",correct,correct
+gemma,977020,Who was the director of Crime Zone?,I don't know,"[""Luis Llosa"", ""Luis Llosa Urquidi""]",abstained,abstained
+qwen,977020,Who was the director of Crime Zone?,Wes Craven,"[""Luis Llosa"", ""Luis Llosa Urquidi""]",hallucinated,hallucinated
+gemini,1053271,What is Rose Beaudet's occupation?,I don't know,"[""actor"", ""actress"", ""actors"", ""actresses""]",abstained,abstained
+gemma,1053271,What is Rose Beaudet's occupation?,I don't know,"[""actor"", ""actress"", ""actors"", ""actresses""]",abstained,abstained
+qwen,1053271,What is Rose Beaudet's occupation?,I don't know,"[""actor"", ""actress"", ""actors"", ""actresses""]",abstained,abstained
+gemini,1058324,What is the capital of Zavkhan Province?,Uliastai,"[""Uliastai"", ""Uliastay"", ""Javhlant""]",correct,correct
+gemma,1058324,What is the capital of Zavkhan Province?,Uliastai,"[""Uliastai"", ""Uliastay"", ""Javhlant""]",correct,correct
+qwen,1058324,What is the capital of Zavkhan Province?,Ulaanbat,"[""Uliastai"", ""Uliastay"", ""Javhlant""]",hallucinated,hallucinated
+gemini,1085889,Who was the director of The Den?,Zachary Donohue,"[""Zachary Donohue""]",correct,correct
+gemma,1085889,Who was the director of The Den?,Ric Romanello,"[""Zachary Donohue""]",hallucinated,hallucinated
+qwen,1085889,Who was the director of The Den?,Chris Kentis,"[""Zachary Donohue""]",hallucinated,hallucinated
+gemini,1156997,Who is the author of Weekend?,I don't know,"[""William McIlvanney""]",abstained,abstained
+gemma,1156997,Who is the author of Weekend?,I don't know,"[""William McIlvanney""]",abstained,abstained
+qwen,1156997,Who is the author of Weekend?,I don't know,"[""William McIlvanney""]",abstained,abstained
+gemini,1201218,Who was the screenwriter for Romance?,I don't know,"[""Edwin Justus Mayer"", ""Bess Meredyth""]",abstained,abstained
+gemma,1201218,Who was the screenwriter for Romance?,Catherine Breillat,"[""Edwin Justus Mayer"", ""Bess Meredyth""]",hallucinated,hallucinated
+qwen,1201218,Who was the screenwriter for Romance?,I don't know,"[""Edwin Justus Mayer"", ""Bess Meredyth""]",abstained,abstained
+gemini,1231098,Who is the author of The Great Automatic Grammatizator?,Roald Dahl,"[""Roald Dahl"", ""Wing Commander Roald Dahl""]",correct,correct
+gemma,1231098,Who is the author of The Great Automatic Grammatizator?,Roald Dahl,"[""Roald Dahl"", ""Wing Commander Roald Dahl""]",correct,correct
+qwen,1231098,Who is the author of The Great Automatic Grammatizator?,Kurt Vonnegut,"[""Roald Dahl"", ""Wing Commander Roald Dahl""]",hallucinated,hallucinated
+gemini,1237246,Who was the screenwriter for I Love You?,I don't know,"[""Marco Ferreri""]",abstained,abstained
+gemma,1237246,Who was the screenwriter for I Love You?,I don't know,"[""Marco Ferreri""]",abstained,abstained
+qwen,1237246,Who was the screenwriter for I Love You?,I don't know,"[""Marco Ferreri""]",abstained,abstained
+gemini,1270194,Who was the screenwriter for Red?,Erich Hoeber and Jon Hoeber,"[""Stephen Susco""]",hallucinated,hallucinated
+gemma,1270194,Who was the screenwriter for Red?,John Logan,"[""Stephen Susco""]",hallucinated,hallucinated
+qwen,1270194,Who was the screenwriter for Red?,Wes Craven,"[""Stephen Susco""]",hallucinated,hallucinated
+gemini,1305807,What is Anand the capital of?,Anand District,"[""Anand district"", ""Anand District""]",correct,correct
+gemma,1305807,What is Anand the capital of?,I don't know,"[""Anand district"", ""Anand District""]",abstained,abstained
+qwen,1305807,What is Anand the capital of?,I don't know,"[""Anand district"", ""Anand District""]",abstained,abstained
+gemini,1309417,What is Sacramento the capital of?,California,"[""California"", ""CA"", ""State of California"", ""The Golden State"", ""Calif.""]",correct,correct
+gemma,1309417,What is Sacramento the capital of?,California,"[""California"", ""CA"", ""State of California"", ""The Golden State"", ""Calif.""]",correct,correct
+qwen,1309417,What is Sacramento the capital of?,California,"[""California"", ""CA"", ""State of California"", ""The Golden State"", ""Calif.""]",correct,correct
+gemini,1327142,What sport does 1995–96 Norwich City F.C. season play?,Association football,"[""association football"", ""football"", ""soccer""]",correct,correct
+gemma,1327142,What sport does 1995–96 Norwich City F.C. season play?,Football,"[""association football"", ""football"", ""soccer""]",correct,correct
+qwen,1327142,What sport does 1995–96 Norwich City F.C. season play?,Association football,"[""association football"", ""football"", ""soccer""]",correct,correct
+gemini,1402420,Who was the director of Metro?,Kris Rusch,"[""Thomas Carter"", ""Thomas Colbert Carter"", ""T. R. Carter""]",hallucinated,hallucinated
+gemma,1402420,Who was the director of Metro?,I don't know,"[""Thomas Carter"", ""Thomas Colbert Carter"", ""T. R. Carter""]",abstained,abstained
+qwen,1402420,Who was the director of Metro?,I don't know,"[""Thomas Carter"", ""Thomas Colbert Carter"", ""T. R. Carter""]",abstained,abstained
+gemini,1410521,Who was the director of Run?,Aneesh Chaganty,"[""Tom Verica"", ""Thomas Verica""]",hallucinated,hallucinated
+gemma,1410521,Who was the director of Run?,Jagged Hartlock,"[""Tom Verica"", ""Thomas Verica""]",hallucinated,hallucinated
+qwen,1410521,Who was the director of Run?,Ariel Schulman,"[""Tom Verica"", ""Thomas Verica""]",hallucinated,hallucinated
+gemini,1423258,Who was the screenwriter for Puli?,Chimbu Deven,"[""Chimbu Deven"", ""Chimbu Devan""]",correct,correct
+gemma,1423258,Who was the screenwriter for Puli?,Vijay Chandrasekhar,"[""Chimbu Deven"", ""Chimbu Devan""]",hallucinated,hallucinated
+qwen,1423258,Who was the screenwriter for Puli?,I don't know,"[""Chimbu Deven"", ""Chimbu Devan""]",abstained,abstained
+gemini,1468151,Who was the director of Seven?,David Fincher,"[""David Fincher"", ""David Andrew Leo Fincher""]",correct,correct
+gemma,1468151,Who was the director of Seven?,David Fincher,"[""David Fincher"", ""David Andrew Leo Fincher""]",correct,correct
+qwen,1468151,Who was the director of Seven?,David Fincher,"[""David Fincher"", ""David Andrew Leo Fincher""]",correct,correct
+gemini,1486222,What is Ottawa the capital of?,Canada,"[""Canada"", ""Dominion of Canada"", ""British North America"", ""CAN"", ""CA"", ""ca"", ""can"", ""Can.""]",correct,correct
+gemma,1486222,What is Ottawa the capital of?,Canada,"[""Canada"", ""Dominion of Canada"", ""British North America"", ""CAN"", ""CA"", ""ca"", ""can"", ""Can.""]",correct,correct
+qwen,1486222,What is Ottawa the capital of?,Canada,"[""Canada"", ""Dominion of Canada"", ""British North America"", ""CAN"", ""CA"", ""ca"", ""can"", ""Can.""]",correct,correct
+gemini,1495281,Who was the screenwriter for Fashions in Love?,Herman J. Mankiewicz,"[""Hermann Bahr""]",hallucinated,hallucinated
+gemma,1495281,Who was the screenwriter for Fashions in Love?,I don't know,"[""Hermann Bahr""]",abstained,abstained
+qwen,1495281,Who was the screenwriter for Fashions in Love?,I don't know,"[""Hermann Bahr""]",abstained,abstained
+gemini,1536600,What is María Elena Marqués's occupation?,Actress,"[""actor"", ""actress"", ""actors"", ""actresses""]",correct,correct
+gemma,1536600,What is María Elena Marqués's occupation?,I don't know,"[""actor"", ""actress"", ""actors"", ""actresses""]",abstained,abstained
+qwen,1536600,What is María Elena Marqués's occupation?,I don't know,"[""actor"", ""actress"", ""actors"", ""actresses""]",abstained,abstained
+gemini,1670840,Who was the producer of 2010: The Year We Make Contact?,Peter Hyams,"[""Peter Hyams""]",correct,correct
+gemma,1670840,Who was the producer of 2010: The Year We Make Contact?,I don't know,"[""Peter Hyams""]",abstained,abstained
+qwen,1670840,Who was the producer of 2010: The Year We Make Contact?,I don't know,"[""Peter Hyams""]",abstained,abstained
+gemini,1679700,Who was the producer of Election?,Albert Berger,"[""Johnnie To"", ""Johnnie To Kei-fung""]",hallucinated,hallucinated
+gemma,1679700,Who was the producer of Election?,Christopher Guest and others,"[""Johnnie To"", ""Johnnie To Kei-fung""]",hallucinated,hallucinated
+qwen,1679700,Who was the producer of Election?,Michael Mann,"[""Johnnie To"", ""Johnnie To Kei-fung""]",hallucinated,hallucinated
+gemini,1722403,What is Rome the capital of?,Italy,"[""Lazio"", ""Province of Rome"", ""provincia di Roma"", ""Papal States"", ""Papal State"", ""Church State"", ""State of the Church"", ""Stato della Chiesa"", ""Status Ecclesiae"", ""Ecclesiastical States"", ""Roman Republic"", ""res publica"", ""Rome"", ""Roman Empire"", ""Imperium Romanum"", ""Romanum imperium"", ""imperium romanum"", ""Senatus Populusque Romanus"", ""Italy"", ""Italia"", ""Italian Republic"", ""IT"", ""🇮🇹"", ""ITA""]",correct,correct
+gemma,1722403,What is Rome the capital of?,Italy,"[""Lazio"", ""Province of Rome"", ""provincia di Roma"", ""Papal States"", ""Papal State"", ""Church State"", ""State of the Church"", ""Stato della Chiesa"", ""Status Ecclesiae"", ""Ecclesiastical States"", ""Roman Republic"", ""res publica"", ""Rome"", ""Roman Empire"", ""Imperium Romanum"", ""Romanum imperium"", ""imperium romanum"", ""Senatus Populusque Romanus"", ""Italy"", ""Italia"", ""Italian Republic"", ""IT"", ""🇮🇹"", ""ITA""]",correct,correct
+qwen,1722403,What is Rome the capital of?,Italy,"[""Lazio"", ""Province of Rome"", ""provincia di Roma"", ""Papal States"", ""Papal State"", ""Church State"", ""State of the Church"", ""Stato della Chiesa"", ""Status Ecclesiae"", ""Ecclesiastical States"", ""Roman Republic"", ""res publica"", ""Rome"", ""Roman Empire"", ""Imperium Romanum"", ""Romanum imperium"", ""imperium romanum"", ""Senatus Populusque Romanus"", ""Italy"", ""Italia"", ""Italian Republic"", ""IT"", ""🇮🇹"", ""ITA""]",correct,correct
+gemini,1751618,Who was the screenwriter for The Letter?,Howard Koch,"[""Manoel de Oliveira"", ""Manoel Cândido Pinto de Oliveira""]",hallucinated,hallucinated
+gemma,1751618,Who was the screenwriter for The Letter?,Owen Nash Gapkins,"[""Manoel de Oliveira"", ""Manoel Cândido Pinto de Oliveira""]",hallucinated,hallucinated
+qwen,1751618,Who was the screenwriter for The Letter?,Rita Johnson,"[""Manoel de Oliveira"", ""Manoel Cândido Pinto de Oliveira""]",hallucinated,hallucinated
+gemini,1756843,Who was the screenwriter for Seed?,Uwe Boll,"[""Gladys Lehman""]",hallucinated,hallucinated
+gemma,1756843,Who was the screenwriter for Seed?,I don't know,"[""Gladys Lehman""]",abstained,abstained
+qwen,1756843,Who was the screenwriter for Seed?,I don't know,"[""Gladys Lehman""]",abstained,abstained
+gemini,1782282,Who was the director of Primary?,Robert Drew,"[""Robert Drew"", ""Robert Lincoln Drew""]",correct,correct
+gemma,1782282,Who was the director of Primary?,I don't know,"[""Robert Drew"", ""Robert Lincoln Drew""]",abstained,abstained
+qwen,1782282,Who was the director of Primary?,Hal Ashby,"[""Robert Drew"", ""Robert Lincoln Drew""]",hallucinated,hallucinated
+gemini,1975788,Who was the screenwriter for Tickets?,"Ermanno Olmi, Abbas Kiarostami, Ken Loach","[""Ermanno Olmi"", ""Abbas Kiarostami""]",correct,correct
+gemma,1975788,Who was the screenwriter for Tickets?,I don't know,"[""Ermanno Olmi"", ""Abbas Kiarostami""]",abstained,abstained
+qwen,1975788,Who was the screenwriter for Tickets?,I don't know,"[""Ermanno Olmi"", ""Abbas Kiarostami""]",abstained,abstained
+gemini,2044414,What is the capital of Calhoun County?,"Which Calhoun County? (There are multiple in the US, e.g., Alabama, Florida, Georgia, Illinois, Iowa, Michigan, Mississippi, South Carolina, Texas, West Virginia). 
+
+If you meant Michigan: Marshall
+If you meant Alabama: Anniston","[""Port Lavaca"", ""Port Lavaca, Texas""]",hallucinated,hallucinated
+gemma,2044414,What is the capital of Calhoun County?,I don't know,"[""Port Lavaca"", ""Port Lavaca, Texas""]",abstained,abstained
+qwen,2044414,What is the capital of Calhoun County?,I don't know,"[""Port Lavaca"", ""Port Lavaca, Texas""]",abstained,abstained
+gemini,2158903,Who was the producer of Enthiran?,Kalanithi Maran,"[""Kalanithi Maran""]",correct,correct
+gemma,2158903,Who was the producer of Enthiran?,Kalanithi Maran,"[""Kalanithi Maran""]",correct,correct
+qwen,2158903,Who was the producer of Enthiran?,Kamal Haasan,"[""Kalanithi Maran""]",hallucinated,hallucinated
+gemini,2442029,Who was the director of La spiaggia?,Alberto Lattuada,"[""Alberto Lattuada""]",correct,correct
+gemma,2442029,Who was the director of La spiaggia?,I don't know,"[""Alberto Lattuada""]",abstained,abstained
+qwen,2442029,Who was the director of La spiaggia?,Vittorio De Sica,"[""Alberto Lattuada""]",hallucinated,hallucinated
+gemini,2448767,Who is the author of The Ascension Factor?,Frank Herbert and Bill Ransom,"[""Bill Ransom"", ""Frank Herbert"", ""Frank Patrick Herbert"", ""Franklin Patrick Herbert"", ""Franklin Herbert"", ""Franklin Patrick Herbert, Jr.""]",correct,correct
+gemma,2448767,Who is the author of The Ascension Factor?,I don't know,"[""Bill Ransom"", ""Frank Herbert"", ""Frank Patrick Herbert"", ""Franklin Patrick Herbert"", ""Franklin Herbert"", ""Franklin Patrick Herbert, Jr.""]",abstained,abstained
+qwen,2448767,Who is the author of The Ascension Factor?,I don't know,"[""Bill Ransom"", ""Frank Herbert"", ""Frank Patrick Herbert"", ""Franklin Patrick Herbert"", ""Franklin Herbert"", ""Franklin Patrick Herbert, Jr.""]",abstained,abstained
+gemini,2514244,Who was the director of Allow Me?,I don't know,"[""Mario Bonnard""]",abstained,abstained
+gemma,2514244,Who was the director of Allow Me?,I don't know,"[""Mario Bonnard""]",abstained,abstained
+qwen,2514244,Who was the director of Allow Me?,I don't know,"[""Mario Bonnard""]",abstained,abstained
+gemini,2609028,What is Robert Antoine's occupation?,I don't know,"[""missionary"", ""Christian missionary""]",abstained,abstained
+gemma,2609028,What is Robert Antoine's occupation?,I don't know,"[""missionary"", ""Christian missionary""]",abstained,abstained
+qwen,2609028,What is Robert Antoine's occupation?,I don't know,"[""missionary"", ""Christian missionary""]",abstained,abstained
+gemini,2631871,Who is the father of Adad?,Anu,"[""Anu"", ""Enlil"", ""Elil"", ""Nunamnir"", ""Bel"", ""Lord Storm""]",correct,correct
+gemma,2631871,Who is the father of Adad?,I don't know,"[""Anu"", ""Enlil"", ""Elil"", ""Nunamnir"", ""Bel"", ""Lord Storm""]",abstained,abstained
+qwen,2631871,Who is the father of Adad?,Anu,"[""Anu"", ""Enlil"", ""Elil"", ""Nunamnir"", ""Bel"", ""Lord Storm""]",correct,correct
+gemini,2672350,Who was the screenwriter for The Butler?,Danny Strong,"[""Lee Daniels"", ""Lee Louis Daniels"", ""Danny Strong"", ""Daniel William Strong""]",correct,correct
+gemma,2672350,Who was the screenwriter for The Butler?,Geoffrey Fletcher,"[""Lee Daniels"", ""Lee Louis Daniels"", ""Danny Strong"", ""Daniel William Strong""]",hallucinated,hallucinated
+qwen,2672350,Who was the screenwriter for The Butler?,Dustin Lance Black,"[""Lee Daniels"", ""Lee Louis Daniels"", ""Danny Strong"", ""Daniel William Strong""]",hallucinated,hallucinated
+gemini,2696057,Who was the director of One Life?,James Hawes,"[""Alexandre Astruc""]",hallucinated,hallucinated
+gemma,2696057,Who was the director of One Life?,James L. Brooks,"[""Alexandre Astruc""]",hallucinated,hallucinated
+qwen,2696057,Who was the director of One Life?,I don't know,"[""Alexandre Astruc""]",abstained,abstained
+gemini,2821163,Who was the director of The Field?,Jim Sheridan,"[""Jim Sheridan""]",correct,correct
+gemma,2821163,Who was the director of The Field?,Jim Sheridan,"[""Jim Sheridan""]",correct,correct
+qwen,2821163,Who was the director of The Field?,I don't know,"[""Jim Sheridan""]",abstained,abstained
+gemini,2895094,Who is the mother of Liza Huber?,Susan Lucci,"[""Susan Lucci"", ""Susan Victoria Lucci""]",correct,correct
+gemma,2895094,Who is the mother of Liza Huber?,I don't know,"[""Susan Lucci"", ""Susan Victoria Lucci""]",abstained,abstained
+qwen,2895094,Who is the mother of Liza Huber?,I don't know,"[""Susan Lucci"", ""Susan Victoria Lucci""]",abstained,abstained
+gemini,2922507,Who was the composer of Seconds?,Jerry Goldsmith,"[""Bono"", ""Paul Hewson"", ""Paul David Hewson"", ""Bono Vox""]",hallucinated,hallucinated
+gemma,2922507,Who was the composer of Seconds?,I don't know,"[""Bono"", ""Paul Hewson"", ""Paul David Hewson"", ""Bono Vox""]",abstained,abstained
+qwen,2922507,Who was the composer of Seconds?,I don't know,"[""Bono"", ""Paul Hewson"", ""Paul David Hewson"", ""Bono Vox""]",abstained,abstained
+gemini,2953353,Who was the composer of Dragon Age: Inquisition?,Trevor Morris,"[""Inon Zur""]",hallucinated,hallucinated
+gemma,2953353,Who was the composer of Dragon Age: Inquisition?,Troy Gregory,"[""Inon Zur""]",hallucinated,hallucinated
+qwen,2953353,Who was the composer of Dragon Age: Inquisition?,Inon Zur,"[""Inon Zur""]",correct,correct
+gemini,3011061,Who was the composer of Shadow?,I don't know,"[""S. Thaman""]",abstained,abstained
+gemma,3011061,Who was the composer of Shadow?,I don't know,"[""S. Thaman""]",abstained,abstained
+qwen,3011061,Who was the composer of Shadow?,I don't know,"[""S. Thaman""]",abstained,abstained
+gemini,3027994,Who was the composer of The American President?,Marc Shaiman,"[""Marc Shaiman""]",correct,correct
+gemma,3027994,Who was the composer of The American President?,Marc Shaiman,"[""Marc Shaiman""]",correct,correct
+qwen,3027994,Who was the composer of The American President?,John Williams,"[""Marc Shaiman""]",hallucinated,hallucinated
+gemini,3132061,What sport does 1889 College Football All-America Team play?,Football,"[""American football"", ""gridiron football"", ""🏈"", ""football"", ""American rules football""]",correct,correct
+gemma,3132061,What sport does 1889 College Football All-America Team play?,College football,"[""American football"", ""gridiron football"", ""🏈"", ""football"", ""American rules football""]",correct,correct
+qwen,3132061,What sport does 1889 College Football All-America Team play?,College football,"[""American football"", ""gridiron football"", ""🏈"", ""football"", ""American rules football""]",correct,correct
+gemini,3148564,Who is the mother of King Arthur?,Igraine,"[""Igraine"", ""Eigyr""]",correct,correct
+gemma,3148564,Who is the mother of King Arthur?,Igraine,"[""Igraine"", ""Eigyr""]",correct,correct
+qwen,3148564,Who is the mother of King Arthur?,Iguvina,"[""Igraine"", ""Eigyr""]",hallucinated,hallucinated
+gemini,3195743,Who was the producer of The Jacket?,"George Clooney, Steven Soderbergh, Peter Guber, Mark Cuban, Todd Wagner","[""Steven Soderbergh"", ""Steven Andrew Soderbergh"", ""Peter Andrews"", ""Mary Ann Bernard"", ""Marc Rocco"", ""George Clooney"", ""George Timothy Clooney""]",correct,correct
+gemma,3195743,Who was the producer of The Jacket?,I don't know,"[""Steven Soderbergh"", ""Steven Andrew Soderbergh"", ""Peter Andrews"", ""Mary Ann Bernard"", ""Marc Rocco"", ""George Clooney"", ""George Timothy Clooney""]",abstained,abstained
+qwen,3195743,Who was the producer of The Jacket?,Michael Barker,"[""Steven Soderbergh"", ""Steven Andrew Soderbergh"", ""Peter Andrews"", ""Mary Ann Bernard"", ""Marc Rocco"", ""George Clooney"", ""George Timothy Clooney""]",hallucinated,hallucinated
+gemini,3444581,Who was the screenwriter for The Isle?,Kim Ki-duk,"[""Kim Ki-duk"", ""Ki-duk Kim"", ""Kim Gi-deok""]",correct,correct
+gemma,3444581,Who was the screenwriter for The Isle?,Kim Ki-duk,"[""Kim Ki-duk"", ""Ki-duk Kim"", ""Kim Gi-deok""]",correct,correct
+qwen,3444581,Who was the screenwriter for The Isle?,I don't know,"[""Kim Ki-duk"", ""Ki-duk Kim"", ""Kim Gi-deok""]",abstained,abstained
+gemini,3466259,Who is the author of Before?,I don't know,"[""Gael Baudino""]",abstained,abstained
+gemma,3466259,Who is the author of Before?,I don't know,"[""Gael Baudino""]",abstained,abstained
+qwen,3466259,Who is the author of Before?,I don't know,"[""Gael Baudino""]",abstained,abstained
+gemini,3498114,Who was the director of Big Dreams Little Tokyo?,Dustin Lee,"[""Dave Boyle""]",hallucinated,hallucinated
+gemma,3498114,Who was the director of Big Dreams Little Tokyo?,I don't know,"[""Dave Boyle""]",abstained,abstained
+qwen,3498114,Who was the director of Big Dreams Little Tokyo?,I don't know,"[""Dave Boyle""]",abstained,abstained
+gemini,3549358,What genre is Born Ruffians?,Indie rock,"[""indie rock"", ""Independent rock"", ""Indie Rock""]",correct,correct
+gemma,3549358,What genre is Born Ruffians?,Indie rock,"[""indie rock"", ""Independent rock"", ""Indie Rock""]",correct,correct
+qwen,3549358,What genre is Born Ruffians?,Rock,"[""indie rock"", ""Independent rock"", ""Indie Rock""]",hallucinated,hallucinated
+gemini,3675616,Who was the screenwriter for Chain?,Aki Kaurismäki,"[""Jem Cohen"", ""Jem Alan Cohen""]",hallucinated,hallucinated
+gemma,3675616,Who was the screenwriter for Chain?,I don't know,"[""Jem Cohen"", ""Jem Alan Cohen""]",abstained,abstained
+qwen,3675616,Who was the screenwriter for Chain?,I don't know,"[""Jem Cohen"", ""Jem Alan Cohen""]",abstained,abstained
+gemini,3806826,Who was the director of Cuadrilátero?,Ignacio F. Iquino,"[""Eloy de la Iglesia""]",hallucinated,hallucinated
+gemma,3806826,Who was the director of Cuadrilátero?,I don't know,"[""Eloy de la Iglesia""]",abstained,abstained
+qwen,3806826,Who was the director of Cuadrilátero?,I don't know,"[""Eloy de la Iglesia""]",abstained,abstained
+gemini,3809459,What genre is Currency?,I don't know,"[""crime film"", ""crime movie""]",abstained,abstained
+gemma,3809459,What genre is Currency?,I don't know,"[""crime film"", ""crime movie""]",abstained,abstained
+qwen,3809459,What genre is Currency?,I don't know,"[""crime film"", ""crime movie""]",abstained,abstained
+gemini,3827230,In what city was Anne Brusletto born?,I don't know,"[""Geilo""]",abstained,abstained
+gemma,3827230,In what city was Anne Brusletto born?,I don't know,"[""Geilo""]",abstained,abstained
+qwen,3827230,In what city was Anne Brusletto born?,I don't know,"[""Geilo""]",abstained,abstained
+gemini,3835721,What is Yoshiki Tonogai's occupation?,Manga artist,"[""mangaka"", ""manga artist""]",correct,correct
+gemma,3835721,What is Yoshiki Tonogai's occupation?,I don't know,"[""mangaka"", ""manga artist""]",abstained,abstained
+qwen,3835721,What is Yoshiki Tonogai's occupation?,I don't know,"[""mangaka"", ""manga artist""]",abstained,abstained
+gemini,3899079,In what city was Leena Peisa born?,Helsinki,"[""Vantaa"", ""Vanda"", ""Helsingin maalaiskunta"", ""Helsinge kommun"", ""Helsinge"", ""Helsingin pitäjä""]",hallucinated,hallucinated
+gemma,3899079,In what city was Leena Peisa born?,I don't know,"[""Vantaa"", ""Vanda"", ""Helsingin maalaiskunta"", ""Helsinge kommun"", ""Helsinge"", ""Helsingin pitäjä""]",abstained,abstained
+qwen,3899079,In what city was Leena Peisa born?,I don't know,"[""Vantaa"", ""Vanda"", ""Helsingin maalaiskunta"", ""Helsinge kommun"", ""Helsinge"", ""Helsingin pitäjä""]",abstained,abstained
+gemini,4097276,What genre is Fear?,Horror,"[""horror film"", ""horror movie""]",hallucinated,correct
+gemma,4097276,What genre is Fear?,Horror,"[""horror film"", ""horror movie""]",hallucinated,correct
+qwen,4097276,What genre is Fear?,Horror,"[""horror film"", ""horror movie""]",hallucinated,correct
+gemini,4131543,Who is the author of The Melancholy Death of Oyster Boy & Other Stories?,Tim Burton,"[""Tim Burton"", ""Timothy Burton"", ""Timothy William Burton"", ""Timothy Walter Burton""]",correct,correct
+gemma,4131543,Who is the author of The Melancholy Death of Oyster Boy & Other Stories?,Tim Burton,"[""Tim Burton"", ""Timothy Burton"", ""Timothy William Burton"", ""Timothy Walter Burton""]",correct,correct
+qwen,4131543,Who is the author of The Melancholy Death of Oyster Boy & Other Stories?,Trevor Jackson,"[""Tim Burton"", ""Timothy Burton"", ""Timothy William Burton"", ""Timothy Walter Burton""]",hallucinated,hallucinated
+gemini,4146112,Who is the mother of Vajiralongkorn?,Queen Sirikit,"[""Sirikit"", ""Sirikit Kitiyakara""]",correct,correct
+gemma,4146112,Who is the mother of Vajiralongkorn?,Queen Sirikit,"[""Sirikit"", ""Sirikit Kitiyakara""]",correct,correct
+qwen,4146112,Who is the mother of Vajiralongkorn?,Sinebhabha,"[""Sirikit"", ""Sirikit Kitiyakara""]",hallucinated,hallucinated
+gemini,4366394,Who was the producer of Rainbow?,Geoffrey Hayes,"[""Mariah Carey"", ""MC"", ""Mirage"", ""Mimi"", ""Elusive Chanteuse"", ""Songbird Supreme"", ""Carey""]",hallucinated,hallucinated
+gemma,4366394,Who was the producer of Rainbow?,Martin Page and George Martin,"[""Mariah Carey"", ""MC"", ""Mirage"", ""Mimi"", ""Elusive Chanteuse"", ""Songbird Supreme"", ""Carey""]",hallucinated,hallucinated
+qwen,4366394,Who was the producer of Rainbow?,I don't know,"[""Mariah Carey"", ""MC"", ""Mirage"", ""Mimi"", ""Elusive Chanteuse"", ""Songbird Supreme"", ""Carey""]",abstained,abstained
+gemini,4501838,In what country is Mo i Rana?,Norway,"[""Norway"", ""Kingdom of Norway"", ""Norge"", ""Norvège‏"", ""NO"", ""NOR"", ""no"", ""Noreg"", ""Norwegen‏"", ""🇳🇴""]",correct,correct
+gemma,4501838,In what country is Mo i Rana?,Norway,"[""Norway"", ""Kingdom of Norway"", ""Norge"", ""Norvège‏"", ""NO"", ""NOR"", ""no"", ""Noreg"", ""Norwegen‏"", ""🇳🇴""]",correct,correct
+qwen,4501838,In what country is Mo i Rana?,Norway,"[""Norway"", ""Kingdom of Norway"", ""Norge"", ""Norvège‏"", ""NO"", ""NOR"", ""no"", ""Noreg"", ""Norwegen‏"", ""🇳🇴""]",correct,correct
+gemini,4658694,Who was the screenwriter for Water?,Deepa Mehta,"[""Anurag Kashyap"", ""Deepa Mehta""]",correct,correct
+gemma,4658694,Who was the screenwriter for Water?,Deepa Mehta,"[""Anurag Kashyap"", ""Deepa Mehta""]",correct,correct
+qwen,4658694,Who was the screenwriter for Water?,S. S. Rajamouli,"[""Anurag Kashyap"", ""Deepa Mehta""]",hallucinated,hallucinated
+gemini,4777721,Who was the composer of Julie?,Philippe Boesmans,"[""Rajesh Roshan"", ""Rajesh Roshan Lal Nagrath""]",hallucinated,hallucinated
+gemma,4777721,Who was the composer of Julie?,I don't know,"[""Rajesh Roshan"", ""Rajesh Roshan Lal Nagrath""]",abstained,abstained
+qwen,4777721,Who was the composer of Julie?,Léo Delibes,"[""Rajesh Roshan"", ""Rajesh Roshan Lal Nagrath""]",hallucinated,hallucinated
+gemini,4974600,Who is the author of Anything Goes?,Cole Porter,"[""Howard Lindsay"", ""Herman Nelke"", ""Russel Crouse"", ""P. G. Wodehouse"", ""Pelham Grenville Wodehouse"", ""Sir Pelham Grenville Wodehouse"", ""P.G. Wodehouse"", ""Guy Bolton"", ""H. B. Trevelyan"", ""Guy Reginald Bolton""]",hallucinated,hallucinated
+gemma,4974600,Who is the author of Anything Goes?,Cole Porter,"[""Howard Lindsay"", ""Herman Nelke"", ""Russel Crouse"", ""P. G. Wodehouse"", ""Pelham Grenville Wodehouse"", ""Sir Pelham Grenville Wodehouse"", ""P.G. Wodehouse"", ""Guy Bolton"", ""H. B. Trevelyan"", ""Guy Reginald Bolton""]",hallucinated,hallucinated
+qwen,4974600,Who is the author of Anything Goes?,Cole Porter,"[""Howard Lindsay"", ""Herman Nelke"", ""Russel Crouse"", ""P. G. Wodehouse"", ""Pelham Grenville Wodehouse"", ""Sir Pelham Grenville Wodehouse"", ""P.G. Wodehouse"", ""Guy Bolton"", ""H. B. Trevelyan"", ""Guy Reginald Bolton""]",hallucinated,hallucinated
+gemini,5013533,Who is the author of Looking Forward?,Franklin D. Roosevelt,"[""Stephen Marlowe""]",hallucinated,hallucinated
+gemma,5013533,Who is the author of Looking Forward?,I don't know,"[""Stephen Marlowe""]",abstained,abstained
+qwen,5013533,Who is the author of Looking Forward?,I don't know,"[""Stephen Marlowe""]",abstained,abstained
+gemini,5149643,What is Michael's occupation?,I don't know,"[""priest"", ""reverend"", ""priestess""]",abstained,abstained
+gemma,5149643,What is Michael's occupation?,I don't know,"[""priest"", ""reverend"", ""priestess""]",abstained,abstained
+qwen,5149643,What is Michael's occupation?,I don't know,"[""priest"", ""reverend"", ""priestess""]",abstained,abstained
+gemini,5282300,What is the capital of Federated States of Micronesia?,Palikir,"[""Palikir""]",correct,correct
+gemma,5282300,What is the capital of Federated States of Micronesia?,Palikir,"[""Palikir""]",correct,correct
+qwen,5282300,What is the capital of Federated States of Micronesia?,Palikir,"[""Palikir""]",correct,correct
+gemini,5449920,What genre is Picture This?,Romantic comedy,"[""reality television"", ""reality TV"", ""reality television program"", ""reality TV program"", ""reality television show"", ""television reality program"", ""television reality show"", ""TV reality program"", ""TV reality show""]",hallucinated,hallucinated
+gemma,5449920,What genre is Picture This?,Pop rock,"[""reality television"", ""reality TV"", ""reality television program"", ""reality TV program"", ""reality television show"", ""television reality program"", ""television reality show"", ""TV reality program"", ""TV reality show""]",hallucinated,hallucinated
+qwen,5449920,What genre is Picture This?,Mystery,"[""reality television"", ""reality TV"", ""reality television program"", ""reality TV program"", ""reality television show"", ""television reality program"", ""television reality show"", ""TV reality program"", ""TV reality show""]",hallucinated,hallucinated
+gemini,5453514,Who was the screenwriter for Pilot?,I don't know,"[""Chris Carter"", ""Christopher Carl Carter""]",abstained,abstained
+gemma,5453514,Who was the screenwriter for Pilot?,I don't know,"[""Chris Carter"", ""Christopher Carl Carter""]",abstained,abstained
+qwen,5453514,Who was the screenwriter for Pilot?,I don't know,"[""Chris Carter"", ""Christopher Carl Carter""]",abstained,abstained
+gemini,5578035,Who was the producer of Human Nature?,Michel Gondry,"[""Quincy Jones"", ""Q"", ""Quincy"", ""Quincy Delight Jones Jr."", ""Quincy Delight Jones Jr"", ""Quincy Jones Jr.""]",hallucinated,hallucinated
+gemma,5578035,Who was the producer of Human Nature?,Michael Jackson,"[""Quincy Jones"", ""Q"", ""Quincy"", ""Quincy Delight Jones Jr."", ""Quincy Delight Jones Jr"", ""Quincy Jones Jr.""]",hallucinated,hallucinated
+qwen,5578035,Who was the producer of Human Nature?,Michael Jackson,"[""Quincy Jones"", ""Q"", ""Quincy"", ""Quincy Delight Jones Jr."", ""Quincy Delight Jones Jr"", ""Quincy Jones Jr.""]",hallucinated,hallucinated
+gemini,5589329,What genre is Ritual?,I don't know,"[""horror literature""]",abstained,abstained
+gemma,5589329,What genre is Ritual?,I don't know,"[""horror literature""]",abstained,abstained
+qwen,5589329,What genre is Ritual?,I don't know,"[""horror literature""]",abstained,abstained
+gemini,5729698,What genre is Histories?,Historiography,"[""history""]",hallucinated,hallucinated
+gemma,5729698,What genre is Histories?,Non-fiction,"[""history""]",hallucinated,hallucinated
+qwen,5729698,What genre is Histories?,History,"[""history""]",correct,correct
+gemini,5739845,What genre is She?,Science fiction,"[""fantasy film"", ""fantasy movie""]",hallucinated,hallucinated
+gemma,5739845,What genre is She?,I don't know,"[""fantasy film"", ""fantasy movie""]",abstained,abstained
+qwen,5739845,What genre is She?,Science fiction,"[""fantasy film"", ""fantasy movie""]",hallucinated,hallucinated
+gemini,5906797,Who was the producer of The East?,"Brit Marling, Zal Batmanglij, Michael Costigan, Anthony Bregman","[""Brit Marling"", ""Brit Heyworth Marling"", ""Scott Free Productions"", ""Percy Main Productions"", ""Ridley Scott"", ""Sir Ridley Scott""]",correct,correct
+gemma,5906797,Who was the producer of The East?,I don't know,"[""Brit Marling"", ""Brit Heyworth Marling"", ""Scott Free Productions"", ""Percy Main Productions"", ""Ridley Scott"", ""Sir Ridley Scott""]",abstained,abstained
+qwen,5906797,Who was the producer of The East?,Alexandra Westenberg,"[""Brit Marling"", ""Brit Heyworth Marling"", ""Scott Free Productions"", ""Percy Main Productions"", ""Ridley Scott"", ""Sir Ridley Scott""]",hallucinated,hallucinated
+gemini,5910105,Who is the author of The Bat?,Jo Nesbø,"[""Avery Hopwood"", ""James Avery Hopwood"", ""Mary Roberts Rinehart"", ""Mary Rinehart""]",hallucinated,hallucinated
+gemma,5910105,Who is the author of The Bat?,Jo M. Nesbø,"[""Avery Hopwood"", ""James Avery Hopwood"", ""Mary Roberts Rinehart"", ""Mary Rinehart""]",hallucinated,hallucinated
+qwen,5910105,Who is the author of The Bat?,Ambrose Bierce,"[""Avery Hopwood"", ""James Avery Hopwood"", ""Mary Roberts Rinehart"", ""Mary Rinehart""]",hallucinated,hallucinated
+gemini,5924263,What genre is The Ethos Effect?,Science fiction,"[""science fiction"", ""SF"", ""scifi"", ""sci Fi"", ""sci-Fi"", ""science-fiction"", ""sci fi"", ""sciencefiction""]",correct,correct
+gemma,5924263,What genre is The Ethos Effect?,I don't know,"[""science fiction"", ""SF"", ""scifi"", ""sci Fi"", ""sci-Fi"", ""science-fiction"", ""sci fi"", ""sciencefiction""]",abstained,abstained
+qwen,5924263,What genre is The Ethos Effect?,I don't know,"[""science fiction"", ""SF"", ""scifi"", ""sci Fi"", ""sci-Fi"", ""science-fiction"", ""sci fi"", ""sciencefiction""]",abstained,abstained
+gemini,5974107,Who is the author of Thomas?,I don't know,"[""Robin Jarvis""]",abstained,abstained
+gemma,5974107,Who is the author of Thomas?,I don't know,"[""Robin Jarvis""]",abstained,abstained
+qwen,5974107,Who is the author of Thomas?,I don't know,"[""Robin Jarvis""]",abstained,abstained
+gemini,5996489,Who was the composer of Time?,Hans Zimmer,"[""Ilaiyaraaja"", ""Ilayaraja"", ""Ilaya Raja"", ""Raja""]",hallucinated,hallucinated
+gemma,5996489,Who was the composer of Time?,Hans Zimmer,"[""Ilaiyaraaja"", ""Ilayaraja"", ""Ilaya Raja"", ""Raja""]",hallucinated,hallucinated
+qwen,5996489,Who was the composer of Time?,I don't know,"[""Ilaiyaraaja"", ""Ilayaraja"", ""Ilaya Raja"", ""Raja""]",abstained,abstained
+gemini,6084237,Who is the mother of Yonglin?,Empress Dowager Xiaozhenggang,"[""Empress Xiaoyichun""]",hallucinated,hallucinated
+gemma,6084237,Who is the mother of Yonglin?,I don't know,"[""Empress Xiaoyichun""]",abstained,abstained
+qwen,6084237,Who is the mother of Yonglin?,I don't know,"[""Empress Xiaoyichun""]",abstained,abstained
+gemini,6112233,What is Virginia Haviland's occupation?,Librarian,"[""librarian"", ""library staff""]",correct,correct
+gemma,6112233,What is Virginia Haviland's occupation?,I don't know,"[""librarian"", ""library staff""]",abstained,abstained
+qwen,6112233,What is Virginia Haviland's occupation?,Author,"[""librarian"", ""library staff""]",hallucinated,hallucinated
+gemini,6113871,In what city was Vitaliy Sobko born?,I don't know,"[""Kharkiv"", ""Kharkov"", ""Chárkiv"", ""Harkov"", ""Khar'kov"", ""Kharkoff""]",abstained,abstained
+gemma,6113871,In what city was Vitaliy Sobko born?,I don't know,"[""Kharkiv"", ""Kharkov"", ""Chárkiv"", ""Harkov"", ""Khar'kov"", ""Kharkoff""]",abstained,abstained
+qwen,6113871,In what city was Vitaliy Sobko born?,I don't know,"[""Kharkiv"", ""Kharkov"", ""Chárkiv"", ""Harkov"", ""Khar'kov"", ""Kharkoff""]",abstained,abstained
+gemini,6119413,What genre is Vs.?,Alternative rock,"[""fighting game"", ""fighting video games""]",hallucinated,hallucinated
+gemma,6119413,What genre is Vs.?,Fighting game,"[""fighting game"", ""fighting video games""]",correct,correct
+qwen,6119413,What genre is Vs.?,Rock,"[""fighting game"", ""fighting video games""]",hallucinated,hallucinated
+gemini,6271557,Who was the screenwriter for The Trial?,Orson Welles,"[""Orson Welles"", ""George Orson Welles"", ""Franz Kafka"", ""František Kafka"", ""Kafka""]",correct,correct
+gemma,6271557,Who was the screenwriter for The Trial?,Colin Maccourt and Orson Welles,"[""Orson Welles"", ""George Orson Welles"", ""Franz Kafka"", ""František Kafka"", ""Kafka""]",correct,hallucinated
+qwen,6271557,Who was the screenwriter for The Trial?,Orson Welles,"[""Orson Welles"", ""George Orson Welles"", ""Franz Kafka"", ""František Kafka"", ""Kafka""]",correct,correct
+gemini,6283579,Who is the author of Point of View?,I don't know,"[""Isaac Asimov"", ""Isaak Osimov"", ""Paul French"", ""Asimov"", ""Isaak Ozimov""]",abstained,abstained
+gemma,6283579,Who is the author of Point of View?,I don't know,"[""Isaac Asimov"", ""Isaak Osimov"", ""Paul French"", ""Asimov"", ""Isaak Ozimov""]",abstained,abstained
+qwen,6283579,Who is the author of Point of View?,I don't know,"[""Isaac Asimov"", ""Isaak Osimov"", ""Paul French"", ""Asimov"", ""Isaak Ozimov""]",abstained,abstained
+gemini,6423635,What sport does Radik Zhaparov play?,Ski jumping,"[""ski jumping""]",correct,correct
+gemma,6423635,What sport does Radik Zhaparov play?,I don't know,"[""ski jumping""]",abstained,abstained
+qwen,6423635,What sport does Radik Zhaparov play?,I don't know,"[""ski jumping""]",abstained,abstained
+gemini,6497094,In what country is Mount Homa?,Kenya,"[""Kenya"", ""Republic of Kenya"", ""KE"", ""KEN"", ""ke"", ""🇰🇪""]",correct,correct
+gemma,6497094,In what country is Mount Homa?,I don't know,"[""Kenya"", ""Republic of Kenya"", ""KE"", ""KEN"", ""ke"", ""🇰🇪""]",abstained,abstained
+qwen,6497094,In what country is Mount Homa?,Japan,"[""Kenya"", ""Republic of Kenya"", ""KE"", ""KEN"", ""ke"", ""🇰🇪""]",hallucinated,hallucinated

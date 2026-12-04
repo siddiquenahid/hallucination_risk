@@ -44,11 +44,17 @@ AUROC is the mean over 50 splits (5 folds grouped by subject, 10 seeds). Step 6 
 │   └── kaggle_open_models.ipynb   runs step 3 on Kaggle (two T4 GPUs)
 ├── figures/
 │   └── make_figures.py        figures of the paper
+├── data/
+│   └── features_popqa.csv     question features used in the paper (September 2026 pageviews)
+├── outputs/
+│   ├── answers/               answers of all three models (plain and full-title passes)
+│   ├── labeled/review_300.csv 300 hand-checked labels
+│   └── results/popqa/         results.md and the 100 hand-checked ambiguity labels
 ├── requirements.txt
 └── .env.example
 ```
 
-`data/` and `outputs/` are created when the scripts run and are not tracked.
+The repository includes the model answers, the question features and the hand labels used in the paper. Running the scripts creates the other files in `data/` and `outputs/`.
 
 ## Setup
 
@@ -61,7 +67,16 @@ cp .env.example .env     # then add your Gemini API key (only needed for step 4)
 
 ## Reproducing the results
 
-Run the steps in order from the repository root.
+**Quick path (a few minutes, CPU only).** The included answers and features are enough to reproduce every number and figure in the paper:
+
+```bash
+python src/05_label.py
+python src/06_analyze.py
+python src/07_error_analysis.py
+python figures/make_figures.py
+```
+
+**Full pipeline.** To recreate everything from scratch, run all steps in order from the repository root.
 
 | Step | Command | Runs on | Output |
 |---|---|---|---|

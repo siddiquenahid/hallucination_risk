@@ -1,9 +1,20 @@
 # Secrets
 .env
 
-# Data and outputs are created by the scripts
-data/
-outputs/
+# Generated files. Only the inputs needed to reproduce the paper are tracked.
+data/*
+!data/features_popqa.csv
+outputs/*
+!outputs/answers/
+!outputs/labeled/
+outputs/labeled/*
+!outputs/labeled/review_300.csv
+!outputs/results/
+outputs/results/*
+!outputs/results/popqa/
+outputs/results/popqa/*
+!outputs/results/popqa/results.md
+!outputs/results/popqa/ambiguity_review.csv
 figures/*.pdf
 
 # Python
