@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Data and outputs are created by the scripts
+data/
+outputs/
+figures/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
