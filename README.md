@@ -82,33 +82,6 @@ Notes:
 - **Step 4** needs `GEMINI_API_KEY` in the environment or in `.env`. Use `--limit 20` for a quick test. The key is never printed.
 - **Step 5** also writes `outputs/labeled/review_300.csv` with 100 answers per model for a hand check. Fill in `your_label`, and step 6 reports the agreement.
 
-## Method details
-
-**Features.** Popularity is `log10(s_pop + 1)`, where `s_pop` is PopQA's monthly pageview count. A *same-name page* is an English Wikipedia article titled exactly with the subject's name, or with the name followed by a bracketed description, such as "Speed (1994 film)". The subject's own page and disambiguation pages are excluded. The famous-namesake feature is 1 if any same-name page has more human pageviews than the subject's page, with all pages counted in the same month. Recency is the number of years since the Wikidata "start time" (P580) of the question's subject–relation–object statement. It exists for 1.1% of questions, so the model also gets a missing-value indicator.
-
-**Models and decoding.** Qwen3.8-27B and Gemma-4-31B-it run in 4-bit (NF4) with greedy decoding and at most 24 new tokens. Gemini 3.5 Flash-Lite runs at temperature 0. All models get the same prompt, which allows "I don't know". A second pass asks the 8,268 questions whose subject has a more specific Wikipedia title again with that title.
-
-**Labels.** An answer is *correct* if a normalized reference answer appears in the normalized answer, *abstained* if it is empty or a refusal, and *hallucinated* otherwise.
-
-**Confidence.** Qwen and Gemma use the mean probability of the generated tokens. Gemini's API returns no token probabilities, so a second turn asks Gemini for the probability that its answer is correct.
-
-**Statistics.**
-
-- **H1:** a logistic regression on all features is compared with three baselines over 50 splits (5 folds grouped by subject, seeds 0–9). The baselines are popularity alone, popularity plus question type, and the per-question-type popularity cutoff of Mallen et al. (2023). Significance uses the one-sided corrected resampled *t*-test (Nadeau and Bengio, 2003) and a bootstrap over subjects with 2,000 resamples.
-- **H2:** a logistic regression of hallucination on the famous-namesake indicator, popularity and question type, with standard errors clustered by subject.
-- **H3:** answers are split into five equal-sized popularity groups.
-
-## Citation
-
-```bibtex
-@misc{siddique2026hallucination,
-  title  = {Hallucination Risk Is Written in the Question: Predicting {LLM} Errors Before Generation},
-  author = {Siddique, Md Nahid},
-  year   = {2026},
-  note   = {Course project, CSCI 680 Natural Language Processing, William \& Mary}
-}
-```
-
 ## License
 
 MIT. See [LICENSE](LICENSE). PopQA is released by its authors under its own license.
