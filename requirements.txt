@@ -1,4 +1,4 @@
-# Steps 1, 2 and 4-7, and the figures (versions used for the paper)
+# Steps 1, 2 and 4-7, and the figures (versions used for the project)
 numpy==2.5.3
 pandas==3.0.6
 scipy==1.18.1

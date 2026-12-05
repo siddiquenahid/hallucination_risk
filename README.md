@@ -1,7 +1,6 @@
 # Hallucination Risk Is Written in the Question
 
-Code for the paper **"Hallucination Risk Is Written in the Question: Predicting LLM Errors Before Generation"**
-(Md Nahid Siddique, CSCI 680 Natural Language Processing, William & Mary, 2026).
+Code for the project **"Hallucination Risk Is Written in the Question: Predicting LLM Errors Before Generation"**.
 
 ![Method overview](figures/method_overview.png)
 
@@ -43,9 +42,9 @@ AUROC is the mean over 50 splits (5 folds grouped by subject, 10 seeds). Step 6 
 ├── notebooks/
 │   └── kaggle_open_models.ipynb   runs step 3 on Kaggle (two T4 GPUs)
 ├── figures/
-│   └── make_figures.py        figures of the paper
+│   └── make_figures.py        project figures
 ├── data/
-│   └── features_popqa.csv     question features used in the paper (September 2026 pageviews)
+│   └── features_popqa.csv     question features used in the project (September 2026 pageviews)
 ├── outputs/
 │   ├── answers/               answers of all three models (plain and full-title passes)
 │   ├── labeled/review_300.csv 300 hand-checked labels
@@ -54,7 +53,7 @@ AUROC is the mean over 50 splits (5 folds grouped by subject, 10 seeds). Step 6 
 └── .env.example
 ```
 
-The repository includes the model answers, the question features and the hand labels used in the paper. Running the scripts creates the other files in `data/` and `outputs/`.
+The repository includes the model answers, the question features and the hand labels used in the project. Running the scripts creates the other files in `data/` and `outputs/`.
 
 ## Setup
 
@@ -67,7 +66,7 @@ cp .env.example .env     # then add your Gemini API key (only needed for step 4)
 
 ## Reproducing the results
 
-**Quick path (a few minutes, CPU only).** The included answers and features are enough to reproduce every number and figure in the paper:
+**Quick path (a few minutes, CPU only).** The included answers and features are enough to reproduce every number and figure in the project:
 
 ```bash
 python src/05_label.py
@@ -92,7 +91,7 @@ python figures/make_figures.py
 Notes:
 
 - **Step 1** downloads PopQA from Hugging Face (`akariasai/PopQA`). Three questions with no subject are dropped, which leaves 14,264.
-- **Step 2** downloads Wikipedia's list of article titles (109 MB, once) and streams Wikimedia's monthly pageview file (6.3 GB, about 1–2 hours). It uses the last full month at run time. The paper used September 2026, so a run in another month gives slightly different pageviews. Results are cached in `data/cache/`, so an interrupted run resumes.
+- **Step 2** downloads Wikipedia's list of article titles (109 MB, once) and streams Wikimedia's monthly pageview file (6.3 GB, about 1–2 hours). It uses the last full month at run time. The project used September 2026, so a run in another month gives slightly different pageviews. Results are cached in `data/cache/`, so an interrupted run resumes.
 - **Step 3** runs on Kaggle. Upload this repository with `data/popqa.csv` as a Kaggle Dataset, open the notebook and set the accelerator to GPU T4 × 2. A session stops after 11 hours. Attach the previous version's output to continue where it stopped. `--dry-run` tests the pipeline without a GPU.
 - **Step 4** needs `GEMINI_API_KEY` in the environment or in `.env`. Use `--limit 20` for a quick test. The key is never printed.
 - **Step 5** also writes `outputs/labeled/review_300.csv` with 100 answers per model for a hand check. Fill in `your_label`, and step 6 reports the agreement.

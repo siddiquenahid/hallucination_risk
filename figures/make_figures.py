@@ -1,4 +1,4 @@
-"""Figures for the paper, written as PDFs next to this script.
+"""Figures for the project, written as PDFs next to this script.
 Usage: python figures/make_figures.py"""
 from pathlib import Path
 

@@ -1,7 +1,7 @@
 # Secrets
 .env
 
-# Generated files. Only the inputs needed to reproduce the paper are tracked.
+# Generated files. Only the inputs needed to reproduce the results are tracked.
 data/*
 !data/features_popqa.csv
 outputs/*
