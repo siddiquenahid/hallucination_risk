@@ -37,7 +37,7 @@ def last_full_month():
     return prev.strftime("%Y%m01"), prev.strftime("%Y%m%d"), prev.strftime("%Y-%m")
 
 
-# ---------------------------------------------------------------- same-name pages
+# ---------- same-name pages ----------
 def same_name_pages(names):
     """{name: [titles that are the name itself or 'name (qualifier)']} from the title list."""
     path = CACHE / "enwiki-all-titles.gz"
@@ -61,7 +61,7 @@ def same_name_pages(names):
     return found
 
 
-# ---------------------------------------------------------------- monthly pageviews
+# ---------- monthly pageviews ----------
 def monthly_views_dump(titles, start):
     """{title: human views in one month}, streamed from Wikimedia's monthly pageview file."""
     cache_file = CACHE / f"pageviews_{start[:6]}.json"
@@ -147,7 +147,7 @@ def monthly_views_api(titles, start, end):
     return cache
 
 
-# ---------------------------------------------------------------- recency
+# ---------- recency ----------
 def start_years(rows):
     """{(subj_qid, pid, obj_qid): earliest start year of that Wikidata statement}."""
     cache_file = CACHE / "start_years.json"

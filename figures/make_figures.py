@@ -39,7 +39,7 @@ def plain(model):
     return d[d["pass"] == "plain"].reset_index(drop=True)
 
 
-# ---------------------------------------------------------------- Figure: H3 by popularity
+# ---------- Figure: H3 by popularity ----------
 def fig_popularity():
     fig, axes = plt.subplots(1, 3, figsize=(2 * COL_W + 0.3, 1.65), sharey=True)
     for ax, (m, name) in zip(axes, MODELS):
@@ -65,7 +65,7 @@ def fig_popularity():
     plt.close(fig)
 
 
-# ---------------------------------------------------------------- Figure: H2 odds ratios
+# ---------- Figure: H2 odds ratios ----------
 def fig_odds():
     # From results.md (logit with subject-clustered standard errors).
     est = {"gemini": (2.91, 2.66, 3.19, 3.72), "gemma": (1.10, 1.00, 1.21, 3.58), "qwen": (1.35, 1.24, 1.48, 2.42)}
@@ -97,7 +97,7 @@ def fig_odds():
     plt.close(fig)
 
 
-# ---------------------------------------------------------------- Figure: flagging curve
+# ---------- Figure: flagging curve ----------
 def fig_flagging():
     fig, ax = plt.subplots(figsize=(COL_W, 1.8))
     for m, name in MODELS:
@@ -123,7 +123,7 @@ def fig_flagging():
     plt.close(fig)
 
 
-# ---------------------------------------------------------------- numbers quoted in the text
+# ---------- numbers quoted in the text ----------
 def confidence_auroc():
     for m, _ in MODELS:
         d = plain(m)
