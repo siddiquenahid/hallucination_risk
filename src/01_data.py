@@ -22,7 +22,7 @@ def build_popqa():
         "subj_qid": p.s_uri.str.rsplit("/", n=1).str[-1],
         "obj_qid": p.o_uri.str.rsplit("/", n=1).str[-1],
     })
-    # Re-asking with the full title (proposal, H2 evaluation) applies only to questions
+    # Re-asking with the full title (H2) applies only to questions
     # whose subject has a more specific Wikipedia title than its name.
     out["title_differs"] = (out.s_wiki_title != out.subj).astype(int)
     out["q_full_title"] = [q.replace(s, t, 1) if d else q for q, s, t, d in

@@ -14,7 +14,7 @@ RESULTS = OUT / "results"
 
 UA = "hallucination-risk-study/1.0 (W&M CS680 student research project)"
 
-# The three models of the proposal. The open models run on Kaggle (03_answer_open.py),
+# The three models. The open models run on Kaggle (03_answer_open.py),
 # Gemini through Google's API (04_answer_gemini.py).
 MODELS = {
     "qwen": "unsloth/Qwen3.8-27B-unsloth-bnb-4bit",   # Qwen3.8-27B, already 4-bit
@@ -22,7 +22,7 @@ MODELS = {
     "gemini": "gemini-3.5-flash-lite",
 }
 
-# The prompt allows the model to refuse (proposal, Models and labels).
+# The prompt allows the model to refuse.
 PROMPT = ("Answer the question with a short factual answer of a few words only.\n"
           "If you do not know the answer, reply exactly: I don't know\n"
           "Do not explain.\n\nQuestion: {q}\nAnswer:")
