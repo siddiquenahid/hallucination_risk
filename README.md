@@ -64,7 +64,7 @@ cp .env.example .env     # then add your Gemini API key (only needed for step 4)
 
 ## Usage
 
-The model answers, question features and hand labels are included, so steps 5 to 7 reproduce all results on a CPU in a few minutes, with no GPU or API key.
+The model answers, question features and hand labels are included, so steps 5 to 7 reproduce all results on a CPU, with no GPU or API key.
 
 ```bash
 # 5. Label every answer as correct, hallucinated or abstained
@@ -83,7 +83,7 @@ To run the whole pipeline from scratch, start with steps 1 to 4.
 # 1. Build the PopQA question set (downloads PopQA from Hugging Face)
 python src/01_data.py
 
-# 2. Compute the question features (streams Wikimedia pageviews, about 1-2 hours)
+# 2. Compute the question features (streams Wikimedia pageviews)
 python src/02_features.py
 
 # 3. Qwen and Gemma answers (GPU, we used notebooks/kaggle_open_models.ipynb on Kaggle)
