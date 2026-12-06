@@ -1,5 +1,3 @@
-"""Step 1: build the PopQA question set (14,264 questions); optionally convert Head-to-Tail.
-Usage: python src/01_data.py [--head-to-tail FILE]"""
 import argparse
 import json
 from pathlib import Path

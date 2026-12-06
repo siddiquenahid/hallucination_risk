@@ -1,5 +1,3 @@
-"""Step 3: Qwen and Gemma answer every question (4-bit, greedy decoding, two T4 GPUs on Kaggle).
-Usage: python src/03_answer_open.py --model qwen|gemma [--dry-run]"""
 import argparse
 import os
 import re

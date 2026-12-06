@@ -1,5 +1,3 @@
-"""Step 2: compute the question features (popularity, question type, famous namesake, recency).
-Usage: python src/02_features.py [--dataset popqa] [--pageviews dump|api]"""
 import argparse
 import datetime as dt
 import gzip

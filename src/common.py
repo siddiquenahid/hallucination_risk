@@ -1,4 +1,3 @@
-"""Settings and helpers shared by every step: paths, models, prompt and the labeling rule."""
 import json
 import os
 import re

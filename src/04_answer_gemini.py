@@ -1,5 +1,3 @@
-"""Step 4: Gemini 3.5 Flash-Lite answers every question through the Gemini API (key in GEMINI_API_KEY).
-Usage: python src/04_answer_gemini.py [--limit 20]"""
 import argparse
 import re
 import time

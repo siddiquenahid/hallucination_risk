@@ -1,5 +1,3 @@
-"""Step 7: check whether questions that every model hallucinates on are ambiguous.
-Usage: python src/07_error_analysis.py [--dataset popqa]"""
 import argparse
 
 import pandas as pd

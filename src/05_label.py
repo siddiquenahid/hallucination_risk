@@ -1,5 +1,3 @@
-"""Step 5: label every answer correct, hallucinated or abstained, and write the hand-check sheet.
-Usage: python src/05_label.py [--dataset popqa]"""
 import argparse
 
 import pandas as pd

@@ -1,5 +1,3 @@
-"""Step 6: test H1-H3, the ablation, flagging and the confidence check, separately for each model.
-Usage: python src/06_analyze.py [--dataset popqa] [--repeats 10]"""
 import argparse
 
 import numpy as np
