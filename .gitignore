@@ -13,9 +13,7 @@ outputs/labeled/*
 outputs/results/*
 !outputs/results/popqa/
 outputs/results/popqa/*
-!outputs/results/popqa/results.md
 !outputs/results/popqa/ambiguity_review.csv
-figures/*.pdf
 
 # Python
 __pycache__/

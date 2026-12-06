@@ -42,13 +42,13 @@ AUROC is the mean over 50 splits (5 folds grouped by subject, 10 seeds). Step 6 
 ├── notebooks/
 │   └── kaggle_open_models.ipynb   runs step 3 on Kaggle (two T4 GPUs)
 ├── figures/
-│   └── make_figures.py        project figures
+│   └── method_overview.png    overview image shown above
 ├── data/
 │   └── features_popqa.csv     question features used in the project (September 2026 pageviews)
 ├── outputs/
 │   ├── answers/               answers of all three models (plain and full-title passes)
 │   ├── labeled/review_300.csv 300 hand-checked labels
-│   └── results/popqa/         results.md and the 100 hand-checked ambiguity labels
+│   └── results/popqa/ambiguity_review.csv  100 hand-checked ambiguity labels
 ├── requirements.txt
 └── .env.example
 ```
@@ -66,13 +66,12 @@ cp .env.example .env     # then add your Gemini API key (only needed for step 4)
 
 ## Reproducing the results
 
-**Quick path (a few minutes, CPU only).** The included answers and features are enough to reproduce every number and figure in the project:
+**Quick path (a few minutes, CPU only).** The included answers and features are enough to reproduce every number in the project:
 
 ```bash
 python src/05_label.py
 python src/06_analyze.py
 python src/07_error_analysis.py
-python figures/make_figures.py
 ```
 
 **Full pipeline.** To recreate everything from scratch, run all steps in order from the repository root.
@@ -86,7 +85,6 @@ python figures/make_figures.py
 | 5 | `python src/05_label.py` | CPU | `outputs/labeled/` |
 | 6 | `python src/06_analyze.py` | CPU | `outputs/results/popqa/results.md` |
 | 7 | `python src/07_error_analysis.py` | CPU | `outputs/results/popqa/error_analysis.md` |
-| Figures | `python figures/make_figures.py` | CPU | `figures/*.pdf` |
 
 Notes:
 
