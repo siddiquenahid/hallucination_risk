@@ -61,3 +61,35 @@ We used Python 3.13.
 pip install -r requirements.txt
 cp .env.example .env     # then add your Gemini API key (only needed for step 4)
 ```
+
+## Usage
+
+The model answers, question features and hand labels are included, so steps 5 to 7 reproduce all results on a CPU in a few minutes, with no GPU or API key.
+
+```bash
+# 5. Label every answer as correct, hallucinated or abstained
+python src/05_label.py
+
+# 6. Test H1-H3, the ablation, flagging and the confidence check
+python src/06_analyze.py
+
+# 7. Error analysis of the questions that all three models hallucinate on
+python src/07_error_analysis.py
+```
+
+To run the whole pipeline from scratch, start with steps 1 to 4.
+
+```bash
+# 1. Build the PopQA question set (downloads PopQA from Hugging Face)
+python src/01_data.py
+
+# 2. Compute the question features (streams Wikimedia pageviews, about 1-2 hours)
+python src/02_features.py
+
+# 3. Qwen and Gemma answers (GPU, we used notebooks/kaggle_open_models.ipynb on Kaggle)
+python src/03_answer_open.py --model qwen
+python src/03_answer_open.py --model gemma
+
+# 4. Gemini answers (needs GEMINI_API_KEY in .env)
+python src/04_answer_gemini.py
+```
