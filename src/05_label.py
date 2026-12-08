@@ -43,14 +43,14 @@ def main():
 
     review_file = LABELED / "review_300.csv"
     review = pd.concat(review_parts)[["model_key", "id", "question", "answer", "possible_answers", "label"]]
-    review["your_label"] = ""
+    review["hand_label"] = ""
     if review_file.exists():                       # keep hand labels already entered
-        old = pd.read_csv(review_file, dtype={"your_label": str}).dropna(subset=["your_label"])
-        review = review.drop(columns="your_label").merge(
-            old[["model_key", "id", "your_label"]], on=["model_key", "id"], how="left")
+        old = pd.read_csv(review_file, dtype={"hand_label": str}).dropna(subset=["hand_label"])
+        review = review.drop(columns="hand_label").merge(
+            old[["model_key", "id", "hand_label"]], on=["model_key", "id"], how="left")
     review.to_csv(review_file, index=False)
     print(f"wrote {review_file.relative_to(LABELED.parent.parent)} "
-          "(fill your_label with correct / hallucinated / abstained)")
+          "(fill hand_label with correct / hallucinated / abstained)")
 
 
 if __name__ == "__main__":

@@ -220,13 +220,13 @@ def hand_check():
     f = LABELED / "review_300.csv"
     if not f.exists():
         return ["review_300.csv not written yet"]
-    r = pd.read_csv(f, dtype={"your_label": str})
-    r = r[r.your_label.fillna("").str.strip() != ""]
+    r = pd.read_csv(f, dtype={"hand_label": str})
+    r = r[r.hand_label.fillna("").str.strip() != ""]
     if r.empty:
-        return ["No hand labels entered yet (fill `your_label` in outputs/labeled/review_300.csv)."]
-    agree = (r.your_label.str.strip().str.lower() == r.label).groupby(r.model_key).mean()
+        return ["No hand labels entered yet (fill `hand_label` in outputs/labeled/review_300.csv)."]
+    agree = (r.hand_label.str.strip().str.lower() == r.label).groupby(r.model_key).mean()
     return [f"{len(r)} answers hand-checked; automatic labels agree on "
-            f"{(r.your_label.str.strip().str.lower() == r.label).mean():.1%} "
+            f"{(r.hand_label.str.strip().str.lower() == r.label).mean():.1%} "
             f"({', '.join(f'{m} {v:.0%}' for m, v in agree.items())})."]
 
 

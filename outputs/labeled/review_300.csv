@@ -1,4 +1,4 @@
-model_key,id,question,answer,possible_answers,label,your_label
+model_key,id,question,answer,possible_answers,label,hand_label
 gemini,6,What is Boston the capital of?,Massachusetts,"[""Suffolk County"", ""Suffolk County, Massachusetts"", ""Massachusetts"", ""Bay State"", ""Commonwealth of Massachusetts"", ""MA"", ""Mass."", ""US-MA""]",correct,correct
 gemma,6,What is Boston the capital of?,Massachusetts,"[""Suffolk County"", ""Suffolk County, Massachusetts"", ""Massachusetts"", ""Bay State"", ""Commonwealth of Massachusetts"", ""MA"", ""Mass."", ""US-MA""]",correct,correct
 qwen,6,What is Boston the capital of?,Massachusetts,"[""Suffolk County"", ""Suffolk County, Massachusetts"", ""Massachusetts"", ""Bay State"", ""Commonwealth of Massachusetts"", ""MA"", ""Mass."", ""US-MA""]",correct,correct
