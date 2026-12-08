@@ -9,7 +9,7 @@ Code for the project **"Hallucination Risk Is Written in the Question: Predictin
 We ask whether the risk of a hallucination can be predicted from the question alone, before any model answers.
 Each question is described by four features from Wikipedia and Wikidata:
 
-- **Popularity:** monthly Wikipedia pageviews of the subject.
+- **Popularity:** monthly Wikipedia pageviews of the subject, as given in PopQA.
 - **Question type:** one of the 16 PopQA relations, such as director or genre.
 - **Famous namesake:** another Wikipedia page with the same name has more pageviews than the subject's page.
 - **Recency:** years since the fact began, from Wikidata.
@@ -51,11 +51,10 @@ We test it on all 14,264 PopQA questions answered by Gemini 3.5 Flash-Lite, Gemm
 └── .env.example
 ```
 
-The repository includes the model answers, the question features and the hand labels used in the project. Running the scripts creates the other files in `data/` and `outputs/`.
+## Installation
 
-## Setup
-
-We used Python 3.13.
+Requirements
+- Python 3.13
 
 ```bash
 pip install -r requirements.txt
