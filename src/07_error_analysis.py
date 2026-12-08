@@ -65,13 +65,13 @@ def main():
         ans = pd.read_csv(LABELED / f"{m}_{args.dataset}.csv")
         ans = ans[ans["pass"] == "plain"].set_index("id").answer
         review[f"answer_{m}"] = review.id.map(ans)
-    review["ambiguous"], review["note"] = "", ""
+    review["shared_name"], review["note"] = "", ""
     if review_file.exists():
         old = pd.read_csv(review_file, dtype=str).fillna("")
-        old = old[old.ambiguous.str.strip() != ""][["id", "ambiguous", "note"]]
+        old = old[old.shared_name.str.strip() != ""][["id", "shared_name", "note"]]
         old["id"] = old.id.astype(review.id.dtype)
-        review = review.drop(columns=["ambiguous", "note"]).merge(old, on="id", how="left")
-        done = review.ambiguous.fillna("").str.strip().str.lower()
+        review = review.drop(columns=["shared_name", "note"]).merge(old, on="id", how="left")
+        done = review.shared_name.fillna("").str.strip().str.lower()
         other = review.note.fillna("").str.strip().str.lower().str.startswith("other entity")
         if (done != "").any():
             lines.append(f"Hand check: in {other.sum()} of {(done != '').sum()} reviewed questions, "
@@ -79,7 +79,7 @@ def main():
     review.to_csv(review_file, index=False)
     (out / "error_analysis.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
-    print(f"\nwrote {out / 'error_analysis.md'} and {review_file.name} (fill `ambiguous` with yes / no)")
+    print(f"\nwrote {out / 'error_analysis.md'} and {review_file.name} (fill `shared_name` with yes / no and `note` with the cause)")
 
 
 if __name__ == "__main__":

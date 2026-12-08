@@ -1,4 +1,4 @@
-id,question,possible_answers,s_wiki_title,famous_namesake,title_differs,answer_gemini,answer_gemma,answer_qwen,ambiguous,note
+id,question,possible_answers,s_wiki_title,famous_namesake,title_differs,answer_gemini,answer_gemma,answer_qwen,shared_name,note
 3559919,Who was the composer of Brand New Day?,"[""Van Morrison"", ""George Morrison"", ""George Ivan Morrison"", ""Sir George Morrison"", ""Sir George Ivan Morrison"", ""Van the Man""]",Brand New Day (Van Morrison song),1,1,Sting,Sting,Duke Ellington,yes,other entity: Sting song
 3772899,Who was the composer of Forever Young?,"[""Jerry Goldsmith"", ""Jerrald King Goldsmith""]",Forever Young (1992 film),1,1,Alphaville,"Alphaville (or Marian Gold, Bernhard Lloyd, and Frank Mertens)",Jule Styne,yes,other entity: Alphaville song
 2317033,What genre is The Other Man?,"[""comedy film"", ""comedy movie""]",The Other Man (1916 film),1,1,Thriller,Psychological thriller,Mystery,yes,other entity: 2008 thriller film
