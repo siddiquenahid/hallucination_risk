@@ -42,7 +42,7 @@ We test it on all 14,264 PopQA questions answered by Gemini 3.5 Flash-Lite, Gemm
 ├── figures/
 │   └── method_overview.png    overview image shown above
 ├── data/
-│   └── features_popqa.csv     question features used in the project (September 2026 pageviews)
+│   └── features_popqa.csv     question features used in the project (namesake from September 2026 pageviews)
 ├── outputs/
 │   ├── answers/               answers of all three models (plain and full-title passes)
 │   ├── labeled/review_300.csv 300 hand-checked labels
